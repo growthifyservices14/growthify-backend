@@ -2,7 +2,7 @@ services:
   backend:
     build: .
     ports:
-      - "8000:8000"
+      - "8001:8000"
     volumes:
       - .:/app
     env_file:
@@ -18,8 +18,8 @@ services:
   db:
     image: postgres:15
     container_name: postgres_db
-    ports:
-      - "5432:5432"
+    # ports:
+    #   - "5432:5432"
     environment:
       POSTGRES_DB: growthify_db
       POSTGRES_USER: postgres
